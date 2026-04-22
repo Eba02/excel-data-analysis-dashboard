@@ -155,4 +155,4 @@ Le graphique **“Montant des ventes réalisées par an”** indique :
 - Nettoyage / structuration de données dans Excel
 - Tableaux croisés dynamiques (agrégation, KPI, comparaisons)
 - Data visualization (dashboard)
-- Analyse business : mix produit, lecture YoY, interprétation à périmètre variable
+- Analyse business
